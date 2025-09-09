@@ -1,0 +1,15 @@
+# Ignore all jar files (like MySQL connector)
+*.jar
+
+# Build output folders
+/target
+/build
+
+# IDE specific files
+/.idea
+/.settings
+.classpath
+.project
+
+# Logs
+*.log

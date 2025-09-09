@@ -1,0 +1,45 @@
+<html>
+  <head>
+     <link rel="stylesheet" href="css\signup.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Adamina&display=swap" rel="stylesheet">
+    <title> Cardamom Connect </title>
+    <script src="js\signup.js"></script>
+  </head>
+  <body>
+  	
+    <header class="header">
+      <div>
+        <p class= "title">CARDAMOM <br>CONNECT</p>
+      </div>
+      <div class="navigation">
+        <a class="home">HOME</a>
+        <a class="about_us">ABOUT US</a>
+        <a class="login">LOGIN</a>
+        <a class="sign_up" href ="sign_up.html">SIGNUP</a>
+      </div>
+    </header>
+    
+  
+    <main>
+      <p class="signup">SIGN UP</p>
+      <form name ="signupForm" action="Signup" method="post" onsubmit = "return validation();">
+      <div class="input_boxes">
+        <input type="text" name = "full_name" id = "full_name" placeholder="Full Name">
+        <input type="text" name = "email" id ="email" placeholder="Email">
+        <input type="text" name = "phone" id = "phone" placeholder="Phone Number">
+        <input type="text" name = "address" id ="address" placeholder="Address">
+        <input type="text" name = "pincode" id ="pincode" placeholder="Pincode">
+        <input type="password" name = "password" id = "password" placeholder="Password">
+        
+        <select class ="user_type" id="usertype" name="usertype">
+          <option value="vendor">Vendor</option>
+          <option value="customer">Customer</option>
+        </select>
+        <input id = "submit" type="submit" value ="Sign Up" >
+      </div>
+      </form>
+    </main>
+    </body>
+</html>
